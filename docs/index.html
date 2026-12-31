@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Speaker: use your phone as a wireless PC speaker</title>
+<meta name="description" content="Free for Windows. Plays your PC's sound in your phone's browser, over your own Wi-Fi. No phone app or account.">
+<meta name="theme-color" content="#0d0b0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Turn your phone into a wireless PC speaker">
+<meta property="og:description" content="Free for Windows. Your PC's sound plays in your phone's browser, over your own Wi-Fi.">
+<meta property="og:url" content="https://umerraza28.github.io/pocket-speaker-releases/">
+<meta property="og:image" content="https://umerraza28.github.io/pocket-speaker-releases/assets/social-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pocket Speaker: turn your phone into a wireless PC speaker. Free for Windows 10 and 11.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preload" href="assets/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="./"><img src="assets/logo.svg" width="209" height="30" alt="Pocket Speaker"></a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#limits">Limits</a>
+    <a href="support.html">Support</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="title">
+    <picture class="glass">
+      <source media="(max-width: 760px)" srcset="assets/glass-tall.jpg" width="1080" height="1350">
+      <img src="assets/glass-wide.jpg" width="1920" height="1080" alt="" fetchpriority="high">
+    </picture>
+    <div class="wrap">
+      <h1 id="title">Turn your phone into a wireless PC speaker.</h1>
+      <div class="hero-foot">
+        <p class="lead">Scan a code, tap Listen, and your PC’s sound plays in your phone’s browser. No phone app, no account.</p>
+        <div>
+          <a class="button" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe">Download for Windows</a>
+          <p class="meta">Free. Version 1.0.2, 19.2 MB, for 64-bit Windows 10 and 11. <a href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest">Release notes</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band clay film" aria-label="Animation">
+    <figure class="wrap">
+      <video controls playsinline preload="none" width="1280" height="720" poster="assets/launch-video-poster.jpg" aria-label="Animation, 12 seconds: play sound on a PC, scan the code, tap once, and the phone is the speaker">
+        <source src="assets/launch-video.mp4" type="video/mp4">
+        <a href="assets/launch-video.mp4">Watch the animation</a>
+      </video>
+      <figcaption>An animation of how it works, not a recording of the app. 12 seconds, with sound.</figcaption>
+    </figure>
+  </section>
+
+  <section class="band cream" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 class="visually-hidden" id="how-title">How it works</h2>
+      <ol class="steps">
+        <li><h3>Install</h3><p>Run the installer on your PC and open Pocket Speaker. It installs for your Windows account only. Windows Firewall may ask for an administrator.</p></li>
+        <li><h3>Scan</h3><p>Point your phone’s camera at the code in the PC window and open the link.</p></li>
+        <li><h3>Listen</h3><p>Tap <strong>Listen on this phone</strong>. What your PC plays now comes out of the phone too.</p></li>
+      </ol>
+      <figure class="window">
+        <img src="assets/windows-app.png" width="1044" height="671" loading="lazy" alt="The Pocket Speaker 1.0.2 window on Windows. It says Ready for a phone over blue light behind ribbed glass. Labels mark where your QR code and PC address show.">
+        <figcaption>The real app window, before a phone connects. We put labels over the QR code and address.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band clay see" aria-labelledby="see-title">
+    <div class="wrap">
+      <div class="see-text">
+        <h2 id="see-title">See where the sound is.</h2>
+        <p class="lead">The light behind the glass is how loud your PC was in the last 30 seconds. If you fall behind, one tap brings you back.</p>
+      </div>
+      <div class="phones">
+        <figure>
+          <img src="assets/phone-live.jpg" width="640" height="1223" loading="lazy" alt="The phone page in Live mode, titled Playing from your PC. Tall red peaks glow behind ribbed glass up to the label Now.">
+          <figcaption><strong>Live</strong> The shortest delay. Keep the phone’s screen on.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/phone-background.jpg" width="640" height="1223" loading="lazy" alt="The phone page in Background mode. A white line marks where playback is, with a button named Jump to live.">
+          <figcaption><strong>Background</strong> Made for a locked phone. Runs a few seconds behind.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band red" id="limits" aria-labelledby="limits-title">
+    <div class="wrap">
+      <h2 id="limits-title">Know this before you download.</h2>
+      <dl class="grid">
+        <div><dt>It has a delay</dt><dd>Fine for music and podcasts. Not for gaming, or video that needs lip-sync. We haven’t measured it, so we don’t quote a figure.</dd></div>
+        <div><dt>It isn’t encrypted</dt><dd>Sound travels over your Wi-Fi as plain HTTP. Only use a network you trust.</dd></div>
+        <div><dt>It isn’t code-signed yet</dt><dd>Windows may warn you about the installer. You can <a href="support.html#verify">check the file</a> before you run it.</dd></div>
+        <div><dt>Your PC keeps playing</dt><dd>The phone gets a copy of the default Windows output. Muting the PC may mute the phone too.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="need-title">
+    <div class="wrap">
+      <h2 id="need-title">One PC. Up to six phones. The same Wi-Fi.</h2>
+      <dl class="grid">
+        <div><dt>PC</dt><dd>64-bit Windows 10 or 11.</dd></div>
+        <div><dt>Phones</dt><dd>Any with a web browser. There is nothing to install on them.</dd></div>
+        <div><dt>Network</dt><dd>PC and phone on the same local network. Sound goes straight between them, with no cloud in the middle.</dd></div>
+        <div><dt>What we tried</dt><dd>It worked on Android and iPhone, including Safari and Opera. Home Wi-Fi and Windows 10 are not tested yet.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band cream split" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <h2 id="privacy-title">Your sound stays on your Wi-Fi.</h2>
+      <div>
+        <details>
+          <summary>What does the app keep?</summary>
+          <p>No sound is written to disk, and the microphone is not captured. The glass keeps 30 seconds of loudness readings in memory, not the sound. A log on your PC, <code>%APPDATA%\PocketSpeaker\diagnostics.log</code>, records events, your phone’s local IP address and its browser name. It is not sent anywhere, and uninstalling removes it.</p>
+        </details>
+        <details>
+          <summary>Does it use the internet?</summary>
+          <p>It asks GitHub for a small file, <code>latest.json</code>, shortly after it opens and every 12 hours while it stays open, to see if there is a new version. That is the only internet request we have found in our code. The PC window is drawn by Microsoft Edge WebView2, a part of Windows. We have not checked whether WebView2 makes requests of its own.</p>
+        </details>
+        <details>
+          <summary>Who can listen?</summary>
+          <p>Anyone on your network who has your link, up to six at once. The link stays the same until you click <strong>New link</strong>, which also disconnects phones.</p>
+        </details>
+        <details>
+          <summary>How do I stop sharing?</summary>
+          <p>Click <strong>Pause sharing</strong> in the PC window, or close the window.</p>
+        </details>
+        <details>
+          <summary>What if the connection drops?</summary>
+          <p>The phone page is designed to reconnect by itself. It did on an iPhone after the PC app restarted, before the new design. A Wi-Fi drop is not tested yet.</p>
+        </details>
+        <details>
+          <summary>Is it really free?</summary>
+          <p>Yes. There is no paid version. The source code is private.</p>
+        </details>
+        <p class="more">Stuck on something? Go to <a href="support.html">setup and support</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero end" aria-labelledby="end-title">
+    <div class="glass"><img src="assets/glass-end.jpg" width="1920" height="1080" alt=""></div>
+    <div class="wrap">
+      <h2 id="end-title">Hear your PC on your phone.</h2>
+      <a class="button" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe">Download for Windows</a>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom">
+  <img src="assets/logo.svg" width="167" height="24" alt="Pocket Speaker" loading="lazy">
+  <p><a href="support.html">Support</a><a href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest">Release notes</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support and setup · Pocket Speaker</title>
+<meta name="description" content="Set up Pocket Speaker, fix common problems, verify your download and uninstall.">
+<meta name="theme-color" content="#0d0b0e">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html"><img src="assets/logo.svg" width="209" height="30" alt="Pocket Speaker"></a>
+  <nav aria-label="Main"><a href="index.html">Home</a></nav>
+</header>
+
+<div class="strip"><img src="assets/glass-end.jpg" width="1920" height="1080" alt=""></div>
+<main class="prose">
+<h1>Setup and support</h1>
+<p class="lead">Get sound on your phone, fix a problem, or check your download.</p>
+<ul class="toc">
+  <li><a href="#setup">Set up</a></li>
+  <li><a href="#troubleshooting">Fix a problem</a></li>
+  <li><a href="#firewall">Firewall</a></li>
+  <li><a href="#modes">Live and Background</a></li>
+  <li><a href="#verify">Verify download</a></li>
+  <li><a href="#privacy">Privacy</a></li>
+  <li><a href="#uninstall">Uninstall</a></li>
+  <li><a href="#contact">Get help</a></li>
+</ul>
+
+<section id="setup">
+<h2>Set it up</h2>
+<h3>What you need</h3>
+<ul>
+  <li>A PC with 64-bit Windows 10 or 11.</li>
+  <li>A phone with a web browser. You don’t need a phone app or an account.</li>
+  <li>Both on the same local network, such as your home Wi-Fi.</li>
+</ul>
+<p class="note">The installer isn’t code-signed yet, so Windows may warn you about it. If you’re not comfortable, it’s fine to stop there. You can <a href="#verify">check the file’s checksum</a> before you decide anything.</p>
+
+<h3>On your PC</h3>
+<ol>
+  <li>Download the installer.<br><a class="button" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe">Download Pocket Speaker 1.0.2</a><br>The file is <code>PocketSpeaker-Setup.exe</code>, 19.2 MB.</li>
+  <li><a href="#verify">Verify the download</a>.</li>
+  <li>Run the installer and finish setup. It installs for your Windows account only.</li>
+  <li>Open <strong>Pocket Speaker</strong>. A window with a QR code appears. It uses Microsoft Edge WebView2, which Windows 11 and up-to-date Windows 10 include. Without it, the same page opens in your browser.</li>
+  <li>If Windows Firewall asks, allow Pocket Speaker on <a href="#firewall">private networks only</a>. Windows may ask for an administrator.</li>
+</ol>
+
+<h3>On your phone</h3>
+<ol>
+  <li>Connect the phone to the same network as the PC.</li>
+  <li>Scan the QR code in the PC window and open the link. You can also click <strong>Copy link</strong> and send the link to your own phone. Keep it private.</li>
+  <li>Tap <strong>Listen on this phone</strong>.</li>
+  <li>Play something on your PC. Turn up the volume on the phone.</li>
+</ol>
+
+<h3>If you use an iPhone</h3>
+<ul>
+  <li>Scan the code with the Camera and open the link in your browser.</li>
+  <li>Keep the page open and the screen on. Leave <strong>Keep screen awake</strong> switched on if you see it.</li>
+  <li>If the screen still turns off, set Auto-Lock to Never in your iPhone settings while you listen. Change it back afterwards.</li>
+  <li>To listen with the phone locked, turn on <a href="#modes">Background mode</a>.</li>
+</ul>
+
+<h3>If you use an Android phone</h3>
+<ul>
+  <li>Scan the code with your camera or a QR scanner and open the link in your browser.</li>
+  <li>Keep the screen on in Live mode for the steadiest sound. To listen with the screen off, try <a href="#modes">Background mode</a>.</li>
+</ul>
+<p class="note">The developer has tried it on Android and on iPhone, including Safari and Opera, and it worked. Before the new design, it also kept playing in Background mode on a locked iPhone, and reconnected by itself after the PC app restarted. Home Wi-Fi, a Wi-Fi drop and Windows 10 aren’t tested yet.</p>
+
+<h3>Use it again</h3>
+<p>The link stays the same between launches until you click <strong>New link</strong>, so you can bookmark it on your phone. A bookmark stops working if your PC’s address or port changes. Then scan the QR code again.</p>
+<p>Closing the Pocket Speaker window stops sharing. <strong>Pause sharing</strong> stops the sound and leaves the app open. <strong>Start sharing</strong> resumes it.</p>
+</section>
+
+<section id="firewall">
+<h2>Firewall and private networks</h2>
+<p>For a short version of this help, click the <strong>?</strong> button in the PC window.</p>
+<p>Your phone connects to your PC over the local network, so Windows Firewall has to let Pocket Speaker in. Allow it on <strong>private</strong> networks only. Leave public unticked. Don’t turn the firewall off.</p>
+
+<h3>Check that your network is private</h3>
+<p>Only mark a network as private if you trust it, such as your home network.</p>
+<ul>
+  <li><strong>Windows 11:</strong> open Settings, then Network &amp; internet. Choose Wi-Fi or Ethernet, then open the properties of the network you’re using. Under network profile type, check that <em>Private network</em> is selected.</li>
+  <li><strong>Windows 10:</strong> open Settings, then Network &amp; Internet. Choose Wi-Fi or Ethernet, click the network you’re using, and check that the network profile is <em>Private</em>.</li>
+</ul>
+
+<h3>If you missed or dismissed the firewall prompt</h3>
+<ol>
+  <li>Open Windows Security, then Firewall &amp; network protection.</li>
+  <li>Choose <em>Allow an app through firewall</em>, then <em>Change settings</em>. Windows may ask for an administrator.</li>
+  <li>Find Pocket Speaker. Tick <em>Private</em>. Leave <em>Public</em> unticked.</li>
+  <li>If it isn’t listed, use <em>Allow another app</em> and pick <code>%LOCALAPPDATA%\Programs\Pocket Speaker\Pocket Speaker.exe</code>.</li>
+</ol>
+</section>
+
+<section id="troubleshooting">
+<h2>Troubleshooting</h2>
+
+<h3>The phone page doesn’t open</h3>
+<ul>
+  <li>Check that Pocket Speaker is open on the PC.</li>
+  <li>Check that the phone is on the same network. Turn off mobile data for a moment if the phone keeps using it.</li>
+  <li>Check the <a href="#firewall">firewall and network profile</a>.</li>
+  <li>Scan the QR code again. The address or port may have changed.</li>
+  <li>Check for a <a href="#network">guest network, VPN or client isolation</a>, and for <a href="#addresses">more than one PC address</a>.</li>
+</ul>
+<p>If the PC window says “No Wi-Fi address found. Connect this PC to Wi-Fi.”, connect the PC to your local network and wait a few seconds.</p>
+
+<h3>The phone says the link was replaced</h3>
+<p>The page says “This link was replaced”, with the label <em>Old link</em>. Someone clicked <strong>New link</strong>, or your settings file was reset. An old link may still open the page, and only fail after you tap the listen button. Scan the QR code that’s on your PC now, and replace your old bookmark.</p>
+<p>If the page says “Scan the code on your PC”, the link is incomplete. Scan the code again.</p>
+
+<h3>Connected, but no sound</h3>
+<ul>
+  <li>Play something on the PC, and turn up the phone’s volume. On iPhone, use the volume buttons.</li>
+  <li>Check that the PC isn’t muted. Muting the PC output may also mute the phone.</li>
+  <li>Pocket Speaker follows the default Windows output. If you changed output device, click <strong>Pause sharing</strong>, then <strong>Start sharing</strong>.</li>
+  <li>If the phone says “Sharing is paused on your PC”, click <strong>Start sharing</strong>.</li>
+  <li>If the PC shows “Your PC can’t share its sound”, check your sound device, then click <strong>Start sharing</strong>.</li>
+  <li>If the phone says “One more tap”, tap <strong>Listen on this phone</strong>.</li>
+  <li>If the phone says “Live sound can’t play in this browser”, it has switched to Background mode. Tap <strong>Listen on this phone</strong> again.</li>
+</ul>
+
+<h3>The phone keeps reconnecting</h3>
+<p>You may see “Your PC went quiet”, with the label <em>Reconnecting</em>. The page retries by itself. Tap <strong>Reconnect now</strong> to try at once.</p>
+<ul>
+  <li>Check that the PC is awake, Pocket Speaker is open, and both are still on the same network.</li>
+  <li>Up to 6 phones can listen at once. If the phone says “Six phones are already listening”, pause one of the others. If it says “Your PC can’t share its sound”, read the message below that. It says what to change on the PC.</li>
+  <li>In Background mode, check your <a href="#surround">surround sound setting</a>.</li>
+</ul>
+
+<h3>Sound breaks up</h3>
+<ul>
+  <li>Move the phone and PC closer to the router, or use 5 GHz Wi-Fi if you have it.</li>
+  <li>The phone may say “Wi-Fi is struggling: move closer to the router or use 5 GHz.”</li>
+  <li>Try turning off low power or battery saver mode on the phone.</li>
+  <li>Try <a href="#modes">Background mode</a>. It adds more delay.</li>
+</ul>
+
+<h3>Sound is delayed</h3>
+<p>Some delay is normal. Live mode has the shortest delay. Background mode adds a few seconds. In Background mode the phone page shows about how far behind the PC it is. That is the page’s own estimate, and it leaves out some of the delay. We haven’t measured the delay ourselves.</p>
+<p>For the shortest delay, tap <strong>Jump to live</strong> or turn <strong>Background mode</strong> off. Both switch the phone to Live mode.</p>
+
+<h3>Sound stops when the phone locks</h3>
+<p>Live mode is meant to be used with the screen on. Keep <strong>Keep screen awake</strong> switched on. Turn on <strong>Background mode</strong> if you want to lock the phone. This worked on one iPhone, in Opera, before the new design. It hasn’t been reported for other phones and browsers.</p>
+
+<h3 id="network">Guest Wi-Fi, VPN or client isolation</h3>
+<ul>
+  <li>Guest networks often stop devices from seeing each other. Use your main network.</li>
+  <li>Turn off any VPN on the PC and the phone, then scan the QR code again.</li>
+  <li>Some routers have a setting called client isolation or AP isolation. If it’s on, the phone can’t reach the PC. Some public, work and school networks block this too.</li>
+</ul>
+
+<h3 id="addresses">Your PC has more than one address</h3>
+<p>With Wi-Fi, Ethernet, VPNs or virtual machines, your PC can have several addresses. Pick another one from the <strong>PC address</strong> list, then scan the new QR code. Choose the address on the same network as your phone.</p>
+
+<h3>Port problems</h3>
+<p>Pocket Speaker normally uses port 8765. If that’s busy, it picks a free one from 8766 to 8799 and remembers it. Your old bookmark then stops working, so scan the code again.</p>
+<ul>
+  <li>“Pocket Speaker is already open. Look for its window on the taskbar.” Use the window that’s already open.</li>
+  <li>“No free network port was found (8765–8799).” Close other programs that may be using these ports, or restart the PC.</li>
+  <li>“Pocket Speaker could not start.” Restart the PC and try again. If it still fails, <a href="#contact">report it</a> with the rest of the message.</li>
+  <li>“Pocket Speaker has stopped”. Open it again from the Start menu.</li>
+</ul>
+
+<h3 id="surround">Surround sound and Background mode</h3>
+<p>Background mode needs a stereo or mono output. If Windows is set to surround sound, such as 5.1 or 7.1, the phone page asks you to change it. Set your Windows audio output to stereo. Then click <strong>Pause sharing</strong> and <strong>Start sharing</strong>.</p>
+
+<h3>Update problems</h3>
+<p>If you see “Couldn’t check. Try again” or “Update failed.”, check your internet connection and try again later. You can keep using the version you have.</p>
+</section>
+
+<section id="modes">
+<h2>Live and Background modes</h2>
+<p>Switch with <strong>Background mode</strong> on the phone page.</p>
+<table>
+  <tr><th></th><th>Live (usual default)</th><th>Background</th></tr>
+  <tr><td>Delay</td><td>Shortest</td><td>A few seconds more</td></tr>
+  <tr><td>Screen</td><td>Should stay on</td><td>Meant to keep playing with the phone locked</td></tr>
+  <tr><td>Good for</td><td>Casual listening with the screen on</td><td>Music and podcasts</td></tr>
+  <tr><td>Surround output</td><td>Plays the first two channels</td><td>Not supported. Set Windows to stereo</td></tr>
+</table>
+<p class="note">We haven’t measured the delay. Locked-screen playback has only been reported from one iPhone, in Opera, before the new design.</p>
+<p>If a browser can’t play Live audio, the page uses Background mode instead.</p>
+</section>
+
+<section id="verify">
+<h2>Verify your download</h2>
+<p>Do this before you run the installer. Open PowerShell and run these commands. Change the folder if you saved the file somewhere else.</p>
+<pre><code>cd $HOME\Downloads
+Get-FileHash .\PocketSpeaker-Setup.exe -Algorithm SHA256</code></pre>
+<p>The <code>Hash</code> value for version 1.0.2 should be this. Capital letters don’t matter.</p>
+<p><code>bec3bd80f1a8c74bb157c16f9c192a1768c18ad94099012440b1e2cd950418a7</code></p>
+<p>If it doesn’t match, don’t run the file. Delete it and <a href="#contact">tell us</a>.</p>
+<h3>What a match means</h3>
+<ul>
+  <li><strong>It does show</strong> that your file is the same, byte for byte, as the 1.0.2 installer this hash was taken from.</li>
+  <li><strong>It doesn’t show</strong> that the program is safe or free of bugs, or who made it. It isn’t a code signature. If someone could change both the download and this page, the hashes could still match.</li>
+</ul>
+</section>
+
+<section id="privacy">
+<h2>Privacy and security</h2>
+<ul>
+  <li><strong>Your audio</strong> goes directly from your PC to your phone over your local network. There’s no account and no cloud relay. Audio isn’t written to disk, and the microphone isn’t captured. To draw the glass, the app keeps loudness readings of the last 30 seconds in memory.</li>
+  <li><strong>The link isn’t encrypted.</strong> Traffic uses plain HTTP and WebSocket. Use a network you trust.</li>
+  <li><strong>The phone link is like a key.</strong> Anyone on your network who has it can listen. Up to 6 listeners can connect at once.</li>
+  <li><strong>New link</strong> makes a new key and disconnects phones. Use it if you shared the link by mistake.</li>
+  <li><strong>Update check:</strong> the app contacts GitHub shortly after it opens, then every 12 hours while it’s open. It does this to look for a new version. GitHub receives the usual request details, such as your public IP address. If you click <strong>Update now</strong>, it downloads the installer from GitHub too. The PC window is drawn by Microsoft Edge WebView2, a part of Windows. We haven’t checked whether WebView2 makes requests of its own.</li>
+  <li><strong>Local log:</strong> <code>%APPDATA%\PocketSpeaker\diagnostics.log</code> records events, your phone’s local IP address, its browser details and playback information. It can include your audio device’s name. The app doesn’t send this file anywhere.</li>
+  <li><strong>Settings:</strong> <code>%APPDATA%\PocketSpeaker\settings.json</code> holds your link’s secret token and port. Don’t share it.</li>
+</ul>
+</section>
+
+<section id="uninstall">
+<h2>Uninstall</h2>
+<ol>
+  <li>Close Pocket Speaker.</li>
+  <li>Open Windows Settings, then Apps. Find <strong>Pocket Speaker</strong> in the list and uninstall it.</li>
+</ol>
+<p>From version 1.0.1, uninstalling also removes your saved phone link and the log. Version 1.0.0 leaves them behind. To delete them yourself:</p>
+<ol>
+  <li>Press the Windows key + R.</li>
+  <li>Type <code>%APPDATA%</code> and press Enter.</li>
+  <li>Delete the <code>PocketSpeaker</code> folder.</li>
+</ol>
+<p>If you reinstall afterwards, you get a new phone link.</p>
+</section>
+
+<section id="contact">
+<h2>Get help</h2>
+<p>Open an issue on the <a href="https://github.com/umerraza28/pocket-speaker-releases/issues">Pocket Speaker issues page</a>. You need a GitHub account. Issues are public, so anyone can read them.</p>
+<p class="note"><strong>Don’t post your phone link, a QR code or any IP address.</strong> Check screenshots and log lines for them first. Don’t attach <code>settings.json</code>.</p>
+<p>Please include:</p>
+<ul>
+  <li>Your Pocket Speaker version, shown in the window title.</li>
+  <li>Your Windows version.</li>
+  <li>Your phone model, its system version and your browser.</li>
+  <li>Live or Background mode.</li>
+  <li>The exact message you see, on the PC or the phone.</li>
+  <li>What you did, what you expected and what happened.</li>
+  <li>Whether you use Wi-Fi or Ethernet, a VPN, or a guest network.</li>
+</ul>
+</section>
+</main>
+
+<footer class="bottom">
+  <img src="assets/logo.svg" width="167" height="24" alt="Pocket Speaker" loading="lazy">
+  <p><a href="index.html">Home</a><a href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest">Release notes</a></p>
+</footer>
+</body>
+</html>

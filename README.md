@@ -1,39 +1,58 @@
-# Pocket Speaker — downloads
+# Pocket Speaker
 
-Use your phone as a wireless speaker for your Windows PC, over your own Wi-Fi.
-No app on the phone, no account, no cloud: scan a QR code and listen.
+Free Windows software that plays your PC's audio on a phone, through the phone's browser. No phone app, no account, no cloud relay.
 
-## Download
+## [Download Pocket Speaker 1.0.2 for Windows](https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe)
 
-**[⬇ Download the latest version](https://github.com/umerraza28/pocket-speaker-releases/releases/latest)**,
-then run `PocketSpeaker-Setup-<version>.exe`.
+[Release notes](https://github.com/umerraza28/pocket-speaker-releases/releases/latest)
 
-- Windows 10 or 11 (64-bit). Installs for your user account only, so no admin is needed.
-- Windows may say *"Windows protected your PC"* because the app is not code-signed yet:
-  click **More info → Run anyway**.
-- The first time you open it, allow Pocket Speaker on **private networks** when Windows Firewall asks.
+The installer isn't code-signed yet, so Windows may warn you about it. If you're not comfortable, it's fine to stop there. You can [check the file](#verify-your-download) first.
 
-## How to use
+## Set it up
 
-1. Open **Pocket Speaker** on the PC. A window with a QR code appears.
-2. Connect the phone to the same Wi-Fi, scan the QR code and open the link.
-3. Tap **Listen on this phone** and play anything on the PC.
+1. Run `PocketSpeaker-Setup.exe` and finish setup.
+2. Open **Pocket Speaker**. If Windows Firewall asks, allow it on **private networks only**.
+3. Connect your phone to the same network. Scan the QR code and open the link.
+4. Tap **Listen on this phone**, then play something on your PC.
 
-Works on iPhone and Android in Safari, Chrome and Opera. Live mode has about 0.1–0.2 s delay.
-Keep the page open. On iPhone, set Auto-Lock to *Never* while listening if your browser can't keep the screen on.
+Closing the PC window stops sharing.
 
-## Updates
+## Requirements
 
-Pocket Speaker checks this page for new versions. When one is out, a green bar appears in the
-app: click **Update now** and it installs and reopens by itself. You can also click
-**Check for updates** at the top of the window.
+- 64-bit Windows 10 or 11. Installs for your account only. Allowing it through Windows Firewall may need an administrator.
+- A phone with a web browser.
+- PC and phone on the same local network.
 
-## Verify a download (optional)
+## Limits
 
-Each release includes `SHA256SUMS.txt`. In PowerShell:
+- **Live mode** (usual default) has the shortest delay, and the screen should stay on.
+- **Background mode** is meant to play with an iPhone locked, and adds a few seconds of delay. It needs a stereo or mono Windows output.
+- The delay has not been measured. It isn't for gaming or tight lip-sync.
+- The developer has tried it on Android and on iPhone, including Safari and Opera, and it worked. Home Wi-Fi and Windows 10 are not tested yet.
+- Guest Wi-Fi, VPNs and router client isolation can block the connection.
+- Up to 6 listeners at once.
+- The connection is not encrypted. Anyone on your network who has the phone link can listen. Click **New link** to replace it.
+- The app contacts GitHub to check for updates.
+
+## Verify your download
+
+In PowerShell, from the folder that holds the file:
 
 ```powershell
-Get-FileHash .\PocketSpeaker-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\PocketSpeaker-Setup.exe -Algorithm SHA256
 ```
 
-This repository only holds the installers; the source code is private.
+Expected for 1.0.2:
+
+```
+bec3bd80f1a8c74bb157c16f9c192a1768c18ad94099012440b1e2cd950418a7
+```
+
+If it doesn't match, don't run the file. A match shows your file is the same as the one this hash was taken from. It doesn't show who made it or that it's safe.
+
+## Support
+
+[Open an issue](https://github.com/umerraza28/pocket-speaker-releases/issues). Issues are public. **Don't post your phone link, QR code or IP address.** Include your app version, Windows version, phone, browser, mode and the exact message you see.
+
+This repository holds the installers. Pocket Speaker is free to use, but its source code is private.
+
