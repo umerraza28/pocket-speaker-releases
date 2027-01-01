@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pocket Speaker: use your phone as a wireless PC speaker</title>
 <meta name="description" content="Free for Windows. Plays your PC's sound in your phone's browser, over your own Wi-Fi. No phone app or account.">
-<meta name="theme-color" content="#0d0b0e">
+<meta name="theme-color" content="#f23a1e">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Turn your phone into a wireless PC speaker">
 <meta property="og:description" content="Free for Windows. Your PC's sound plays in your phone's browser, over your own Wi-Fi.">
@@ -18,149 +18,174 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preload" href="assets/hanken.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="landing.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/ScrollSmoother.min.js" defer></script>
+<script src="assets/vendor/SplitText.min.js" defer></script>
+<script src="glass.js" defer></script>
+<script src="landing.js" defer></script>
 </head>
 <body>
-<header class="top">
-  <a class="logo" href="./"><img src="assets/logo.svg" width="203" height="30" alt="Pocket Speaker"></a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" data-theme="red">
+  <a class="logo" href="./" aria-label="Pocket Speaker, home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1014" height="150" viewBox="0 0 1014 150"><path fill="#ef472a" d="M0 0h42v150H0z M49 0h42v84H49z M98 0a42 42 0 0 1 0 84z"/><path fill="#ffffff" d="M180.27 120V30H210Q225.21 30 232.97 36.49Q240.73 42.99 240.73 56.06Q240.73 69.12 232.86 75.97Q225 82.81 210 82.81H196.85V120ZM196.85 67.94H208.29Q215.73 67.94 219.87 65.33Q224.02 62.72 224.02 56.26Q224.02 50.01 220.08 47.47Q216.14 44.93 208.29 44.93H196.85ZM275.07 121.27Q265.85 121.27 258.58 116.99Q251.31 112.72 247.15 105.19Q242.99 97.67 242.99 88.07Q242.99 78.47 247.12 71.01Q251.25 63.55 258.52 59.31Q265.79 55.08 275.06 55.08Q284.34 55.08 291.51 59.3Q298.69 63.53 302.85 71.01Q307.01 78.48 307.01 88.11Q307.01 97.66 302.87 105.16Q298.72 112.66 291.51 116.96Q284.29 121.27 275.07 121.27ZM275.09 107.17Q280.05 107.17 283.61 104.88Q287.18 102.59 289.05 98.29Q290.92 93.99 290.92 88.1Q290.92 82.09 289.05 77.87Q287.18 73.64 283.61 71.38Q280.05 69.12 275.09 69.12Q270.03 69.12 266.44 71.41Q262.85 73.7 260.94 77.89Q259.03 82.09 259.03 88.1Q259.03 93.99 260.94 98.29Q262.85 102.59 266.44 104.88Q270.03 107.17 275.09 107.17ZM341.81 121.27Q334.09 121.27 328.29 118.53Q322.49 115.79 318.59 111.09Q314.69 106.39 312.75 100.45Q310.82 94.51 310.82 88.11Q310.82 81.75 312.75 75.81Q314.69 69.87 318.59 65.21Q322.49 60.55 328.29 57.81Q334.09 55.08 341.81 55.08Q351.47 55.08 358.59 59.7Q365.72 64.32 369.18 73.82L355.16 79.35Q353.66 74.78 350.47 71.89Q347.28 69 341.81 69Q336.57 69 333.25 71.77Q329.93 74.55 328.39 78.91Q326.85 83.28 326.85 88.11Q326.85 92.94 328.39 97.36Q329.93 101.79 333.25 104.54Q336.57 107.29 341.81 107.29Q347.28 107.29 350.47 104.43Q353.66 101.56 355.16 96.94L369.18 102.46Q365.72 111.97 358.59 116.62Q351.47 121.27 341.81 121.27ZM418.5 120 400.11 90.92 390.14 102.1V81.99L414.49 56.34H434.92L411.83 80.15L437.58 120ZM375.42 120V30H391.51V120ZM470.45 121.27Q462.18 121.27 456.22 118.59Q450.25 115.92 446.45 111.28Q442.66 106.65 440.86 100.77Q439.07 94.9 439.07 88.55Q439.07 82.35 440.84 76.38Q442.61 70.42 446.24 65.61Q449.86 60.81 455.64 57.94Q461.41 55.08 469.41 55.08Q476.85 55.08 482.4 57.59Q487.96 60.11 491.61 64.58Q495.26 69.05 497.1 74.94Q498.93 80.82 498.93 87.56Q498.93 88.55 498.87 90.15Q498.8 91.75 498.54 93.56H455.11Q455.73 100.37 460.18 103.83Q464.64 107.29 471.27 107.29Q476.28 107.29 480.88 105.6Q485.48 103.91 489.09 100.61L497.1 111.5Q492.68 115.02 488.65 117.17Q484.62 119.33 480.3 120.3Q475.97 121.27 470.45 121.27ZM483.13 85.52Q483.38 84.49 483.53 83.46Q483.67 82.42 483.67 81.47Q483.67 78.76 482.69 76.39Q481.71 74.03 479.89 72.25Q478.06 70.47 475.51 69.45Q472.95 68.43 469.75 68.43Q464.97 68.43 461.78 70.39Q458.59 72.35 456.94 75.37Q455.29 78.4 454.9 81.7H488.45ZM530.96 121.27Q525.89 121.27 521.48 119.33Q517.06 117.39 514.41 113.01Q511.77 108.64 511.77 101.33V41.54L527.99 32.79V96.86Q527.99 102.39 529.51 105.25Q531.03 108.12 535.35 108.12Q536.64 108.12 538.29 107.84Q539.94 107.55 541.85 107.04V119.35Q539.17 120.34 536.46 120.8Q533.74 121.27 530.96 121.27ZM500.15 68.81V56.34H541.85V68.81ZM606.78 121.73Q592.37 121.73 583.18 114.24Q573.98 106.75 571.97 94.3L588.27 90.28Q589.69 98.54 594.76 102.71Q599.83 106.88 607.32 106.88Q611.35 106.88 614.54 105.49Q617.73 104.09 619.59 101.43Q621.45 98.77 621.45 95.26Q621.45 91.8 619.49 89.36Q617.53 86.92 613.6 84.87Q609.67 82.81 603.76 80.57Q595.26 77.26 589.53 73.48Q583.8 69.69 580.93 64.63Q578.06 59.57 578.06 52.73Q578.06 45.49 581.62 39.93Q585.17 34.36 591.58 31.18Q598 27.99 606.47 27.99Q615.54 27.99 622.55 32.13Q629.56 36.28 633.79 44.59L620.5 52.7Q617.84 47.87 614.16 45.33Q610.47 42.78 605.93 42.78Q602.78 42.78 600.25 44Q597.72 45.21 596.25 47.37Q594.77 49.52 594.77 52.39Q594.77 55.36 596.52 57.68Q598.26 60.01 602.18 62.09Q606.11 64.17 612.46 66.57Q620.8 69.69 626.45 73.41Q632.09 77.13 635.06 82.13Q638.03 87.12 638.03 94.23Q638.03 102.23 634.09 108.44Q630.15 114.65 623.14 118.19Q616.13 121.73 606.78 121.73ZM644.83 146.34V56.34H660.79V73.39L657 74.73Q658.67 67.08 662.05 62.84Q665.42 58.59 669.84 56.83Q674.27 55.08 679.03 55.08Q687.44 55.08 693.54 59.4Q699.63 63.73 702.9 71.23Q706.17 78.73 706.17 88.24Q706.17 98.57 702.53 105.99Q698.88 113.41 692.73 117.34Q686.57 121.27 679.03 121.27Q673.96 121.27 669.46 119.23Q664.95 117.19 661.8 112.96Q658.65 108.74 657.46 102.28L660.79 102.8V146.34ZM674.66 106.6Q679.39 106.6 682.83 104.35Q686.28 102.1 688.18 97.95Q690.08 93.79 690.08 88.24Q690.08 82.61 688.18 78.45Q686.28 74.29 682.83 72.04Q679.39 69.8 674.66 69.8Q670.01 69.8 666.55 72.08Q663.09 74.37 661.22 78.49Q659.35 82.61 659.35 88.24Q659.35 93.79 661.22 97.91Q663.09 102.03 666.55 104.31Q670.01 106.6 674.66 106.6ZM740.95 121.27Q732.68 121.27 726.72 118.59Q720.75 115.92 716.95 111.28Q713.16 106.65 711.36 100.77Q709.57 94.9 709.57 88.55Q709.57 82.35 711.34 76.38Q713.11 70.42 716.74 65.61Q720.36 60.81 726.14 57.94Q731.91 55.08 739.91 55.08Q747.35 55.08 752.9 57.59Q758.46 60.11 762.11 64.58Q765.76 69.05 767.6 74.94Q769.43 80.82 769.43 87.56Q769.43 88.55 769.37 90.15Q769.3 91.75 769.04 93.56H725.61Q726.23 100.37 730.68 103.83Q735.14 107.29 741.77 107.29Q746.78 107.29 751.38 105.6Q755.98 103.91 759.59 100.61L767.6 111.5Q763.18 115.02 759.15 117.17Q755.12 119.33 750.8 120.3Q746.47 121.27 740.95 121.27ZM753.63 85.52Q753.88 84.49 754.03 83.46Q754.17 82.42 754.17 81.47Q754.17 78.76 753.19 76.39Q752.21 74.03 750.39 72.25Q748.56 70.47 746.01 69.45Q743.45 68.43 740.25 68.43Q735.47 68.43 732.28 70.39Q729.09 72.35 727.44 75.37Q725.79 78.4 725.4 81.7H758.95ZM817.38 120 816.15 110.39V79.79Q816.15 74.13 812.58 71.37Q809.02 68.61 802.95 68.61Q797.86 68.61 792.64 70.58Q787.43 72.56 783.4 76.2L775.29 65.3Q781.98 59.8 789.02 57.44Q796.05 55.08 804.27 55.08Q817.41 55.08 824.76 61.65Q832.1 68.22 832.1 79.79V120ZM798.2 121.27Q791.2 121.27 785.68 118.67Q780.17 116.07 777.03 111.32Q773.9 106.57 773.9 100.32Q773.9 94.87 776.18 90.92Q778.47 86.97 782.21 84.83Q785.34 82.94 789.31 82.14Q793.29 81.34 797.76 81.34H817.49V93.25H800.08Q798.02 93.25 796.04 93.61Q794.06 93.97 792.59 95.03Q791.38 95.93 790.68 97.29Q789.98 98.64 789.98 100.37Q789.98 104.01 792.84 106.17Q795.69 108.33 800.47 108.33Q804.76 108.33 808.31 106.45Q811.86 104.58 814 101.3Q816.15 98.02 816.15 93.84L820.43 102.28Q818.65 108.97 815.25 113.18Q811.86 117.39 807.48 119.33Q803.1 121.27 798.2 121.27ZM884 120 865.61 90.92 855.64 102.1V81.99L879.99 56.34H900.42L877.33 80.15L903.08 120ZM840.92 120V30H857.01V120ZM936.45 121.27Q928.18 121.27 922.22 118.59Q916.25 115.92 912.45 111.28Q908.66 106.65 906.86 100.77Q905.07 94.9 905.07 88.55Q905.07 82.35 906.84 76.38Q908.61 70.42 912.24 65.61Q915.86 60.81 921.64 57.94Q927.41 55.08 935.41 55.08Q942.85 55.08 948.4 57.59Q953.96 60.11 957.61 64.58Q961.26 69.05 963.1 74.94Q964.93 80.82 964.93 87.56Q964.93 88.55 964.87 90.15Q964.8 91.75 964.54 93.56H921.11Q921.73 100.37 926.18 103.83Q930.64 107.29 937.27 107.29Q942.28 107.29 946.88 105.6Q951.48 103.91 955.09 100.61L963.1 111.5Q958.68 115.02 954.65 117.17Q950.62 119.33 946.3 120.3Q941.97 121.27 936.45 121.27ZM949.13 85.52Q949.38 84.49 949.53 83.46Q949.67 82.42 949.67 81.47Q949.67 78.76 948.69 76.39Q947.71 74.03 945.89 72.25Q944.06 70.47 941.51 69.45Q938.95 68.43 935.75 68.43Q930.97 68.43 927.78 70.39Q924.59 72.35 922.94 75.37Q921.29 78.4 920.9 81.7H954.45ZM970.34 120V56.34H986.5V73.62L983.97 73.88Q984.41 68.35 987.37 64.11Q990.33 59.88 994.68 57.48Q999.03 55.08 1003.5 55.08Q1006.7 55.08 1009.61 55.92Q1012.51 56.75 1015.66 58.69L1007.91 73.15Q1006.52 72.3 1004.27 71.67Q1002.03 71.04 999.86 71.04Q997.3 71.04 994.89 71.97Q992.47 72.9 990.6 74.84Q988.73 76.79 987.67 79.92Q987.07 81.73 986.75 84.56Q986.43 87.38 986.43 92.65V120Z"/></svg></a>
   <nav aria-label="Main">
-    <a href="#how">How it works</a>
-    <a href="#limits">Limits</a>
-    <a href="support.html">Support</a>
+    <a class="roll" href="#how"><span data-text="How it works">How it works</span></a>
+    <a class="roll" href="#limits"><span data-text="Limits">Limits</span></a>
+    <a class="roll" href="support.html"><span data-text="Support">Support</span></a>
   </nav>
+  <a class="btn small magnet" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe"><span>Download</span></a>
 </header>
 
-<main>
-  <section class="hero" aria-labelledby="title">
-    <picture class="glass">
-      <source media="(max-width: 760px)" srcset="assets/glass-tall.jpg" width="1080" height="1350">
-      <img src="assets/glass-wide.jpg" width="1920" height="1080" alt="" fetchpriority="high">
-    </picture>
-    <div class="wrap">
-      <h1 id="title">Turn your phone into a wireless PC speaker.</h1>
-      <div class="hero-foot">
-        <p class="lead">Scan a code, tap Listen, and your PC’s sound plays in your phone’s browser. No phone app, no account.</p>
-        <div>
-          <a class="button" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe">Download for Windows</a>
-          <p class="meta">Free. Version 1.0.3, 17.2 MB, for 64-bit Windows 10 and 11. <a href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest">Release notes</a></p>
-        </div>
+<div id="smooth-wrapper">
+<div id="smooth-content">
+<main id="main">
+
+  <div class="stage">
+    <section class="hero" data-theme="red" aria-labelledby="title">
+      <h1 id="title" class="giant">
+        <span class="line"><span class="fit">Your phone is</span></span>
+        <span class="line"><span class="fit">the speaker.</span></span>
+      </h1>
+      <p class="hero-lead">Scan a code, tap Listen, and your PC’s sound plays in your phone’s browser. No phone app, no account.</p>
+      <div class="hero-cta">
+        <a class="btn magnet" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe"><span>Download for Windows</span></a>
+        <p class="meta">Free. Version 1.0.3, 17.2 MB, for 64-bit Windows 10 and 11. <a href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest">Release notes</a></p>
       </div>
+      <div class="hero-phone device-slot">
+        <img src="assets/phone-live.jpg" width="640" height="1223" alt="The Pocket Speaker phone page, playing from your PC">
+      </div>
+    </section>
+
+    <section class="portal" data-theme="ink" aria-labelledby="see-title">
+      <canvas class="portal-glass" data-cursor="Touch" aria-hidden="true"></canvas>
+      <div class="portal-shade"></div>
+      <div class="portal-words">
+        <h2 id="see-title" class="giant">See where<br>the sound is.</h2>
+        <p>The light behind the glass is how loud your PC was in the last 30 seconds. <span class="jsonly">Run your pointer through it.</span></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="demo" data-theme="ink" aria-labelledby="demo-title">
+    <div class="demo-words">
+      <p class="huge-num" aria-hidden="true"><span data-count="30">30</span></p>
+      <h2 id="demo-title">seconds of your PC’s sound, lit up behind the glass.</h2>
+      <p class="soft">If it drops, you see where.</p>
+      <div class="modes" role="group" aria-label="Try the two playback modes">
+        <button type="button" class="mode" data-mode="live" aria-pressed="true"><b>Live</b><small>The shortest delay. Keep the phone’s screen on.</small></button>
+        <button type="button" class="mode" data-mode="background" aria-pressed="false"><b>Background</b><small>Plays with the phone locked, a few seconds behind. One tap jumps back to now.</small></button>
+      </div>
+      <button type="button" class="beat magnet" aria-pressed="false"><i aria-hidden="true"><s></s><s></s><s></s><s></s></i><span>Play a demo beat</span></button>
+      <p class="tiny">The beat is made by this page to move the glass. It is not your PC’s sound.</p>
+    </div>
+    <div class="demo-phone device-slot">
+      <img src="assets/phone-background.jpg" width="640" height="1223" loading="lazy" alt="The phone page in Background mode, with a button named Jump to live">
     </div>
   </section>
 
-  <section class="band clay film" aria-label="Animation">
-    <figure class="wrap">
-      <video controls playsinline preload="none" width="1280" height="720" poster="assets/launch-video-poster.jpg" aria-label="Animation, 12 seconds: play sound on a PC, scan the code, tap once, and the phone is the speaker">
-        <source src="assets/launch-video.mp4" type="video/mp4">
-        <a href="assets/launch-video.mp4">Watch the animation</a>
-      </video>
+  <section class="how" id="how" data-theme="cream" aria-labelledby="how-title">
+    <div class="how-pin">
+      <h2 id="how-title" data-split>Three steps. No phone app.</h2>
+      <ol class="steps">
+        <li><i aria-hidden="true"></i><button type="button"><b><em>1</em> Install</b></button><p>Run the installer on your PC and open Pocket Speaker. It installs for your Windows account only.</p></li>
+        <li><i aria-hidden="true"></i><button type="button"><b><em>2</em> Scan</b></button><p>Point your phone’s camera at the code in the PC window and open the link.</p></li>
+        <li><i aria-hidden="true"></i><button type="button"><b><em>3</em> Listen</b></button><p>Tap <strong>Listen on this phone</strong>. What your PC plays now comes out of the phone too.</p></li>
+      </ol>
+      <div class="scene">
+        <div class="pc-slot"><img src="assets/windows-app.png" width="1044" height="671" loading="lazy" alt="The Pocket Speaker window on Windows, ready for a phone"></div>
+        <div class="step-phone device-slot"></div>
+      </div>
+      <p class="how-note">PC and phone stay on the same Wi-Fi. Windows Firewall may ask for an administrator.</p>
+    </div>
+  </section>
+
+  <section class="film" data-theme="ink" aria-label="Animation">
+    <figure>
+      <div class="film-box" data-cursor="Play">
+        <video controls playsinline preload="none" width="1280" height="720" poster="assets/launch-video-poster.jpg" aria-label="Animation, 12 seconds: play sound on a PC, scan the code, tap once, and the phone is the speaker">
+          <source src="assets/launch-video.mp4" type="video/mp4">
+          <a href="assets/launch-video.mp4">Watch the animation</a>
+        </video>
+        <button type="button" class="play" aria-label="Play the animation with sound"><svg width="30" height="34" viewBox="0 0 20 22" fill="currentColor" aria-hidden="true"><path d="M2 2.700v16.600c0 1.200 1.300 1.900 2.300 1.300l13.300-8.300c1-.6 1-2 0-2.600L4.300 1.400C3.300.8 2 1.500 2 2.700Z"/></svg></button>
+      </div>
       <figcaption>An animation of how it works, not a recording of the app. 12 seconds, with sound.</figcaption>
     </figure>
   </section>
 
-  <section class="band cream" id="how" aria-labelledby="how-title">
-    <div class="wrap">
-      <h2 class="visually-hidden" id="how-title">How it works</h2>
-      <ol class="steps">
-        <li><h3>Install</h3><p>Run the installer on your PC and open Pocket Speaker. It installs for your Windows account only. Windows Firewall may ask for an administrator.</p></li>
-        <li><h3>Scan</h3><p>Point your phone’s camera at the code in the PC window and open the link.</p></li>
-        <li><h3>Listen</h3><p>Tap <strong>Listen on this phone</strong>. What your PC plays now comes out of the phone too.</p></li>
-      </ol>
-      <figure class="window">
-        <img src="assets/windows-app.png" width="1044" height="671" loading="lazy" alt="The Pocket Speaker 1.0.3 window on Windows. It says Ready for a phone over blue light behind ribbed glass. Labels mark where your QR code and PC address show.">
-        <figcaption>The real app window, before a phone connects. We put labels over the QR code and address.</figcaption>
-      </figure>
+  <section class="need" data-theme="red" aria-labelledby="need-title">
+    <h2 id="need-title" class="giant" data-split>One PC.<br>Six phones.<br>Same Wi-Fi.</h2>
+    <div class="places">
+      <div class="ribs" role="group" aria-label="Six places for phones"></div>
+      <p><output>6</output> of 6 places used. Up to six phones can listen at once.</p>
+    </div>
+    <dl class="specs">
+      <div><dt>PC</dt><dd>64-bit Windows 10 or 11.</dd></div>
+      <div><dt>Phones</dt><dd>Any with a web browser. There is nothing to install on them.</dd></div>
+      <div><dt>Network</dt><dd>PC and phone on the same local network. Sound goes straight between them, with no cloud in the middle.</dd></div>
+      <div><dt>What we tried</dt><dd>It worked on Android and iPhone, including Safari and Opera. Home Wi-Fi and Windows 10 are not tested yet.</dd></div>
+    </dl>
+  </section>
+
+  <section class="limits" id="limits" data-theme="clay" aria-labelledby="limits-title">
+    <h2 id="limits-title">Know this before you download.</h2>
+    <dl>
+      <div><dt data-split>It has a delay.</dt><dd>Fine for music and podcasts. Not for gaming, or video that needs lip-sync. We haven’t measured it, so we don’t quote a figure.</dd></div>
+      <div><dt data-split>It isn’t encrypted.</dt><dd>Sound travels over your Wi-Fi as plain HTTP. Only use a network you trust.</dd></div>
+      <div><dt data-split>It isn’t signed yet.</dt><dd>Windows may warn you about the installer. You can <a href="support.html#verify">check the file</a> before you run it.</dd></div>
+      <div><dt data-split>Your PC keeps playing.</dt><dd>The phone gets a copy of the default Windows output. Muting the PC may mute the phone too.</dd></div>
+    </dl>
+  </section>
+
+  <section class="privacy" id="privacy" data-theme="cream" aria-labelledby="privacy-title">
+    <h2 id="privacy-title" class="giant" data-split>Your sound<br>stays on<br>your Wi-Fi.</h2>
+    <div class="faq">
+      <details>
+        <summary>What does the app keep?</summary>
+        <div><p>No sound is written to disk, and the microphone is not captured. The glass keeps 30 seconds of loudness readings in memory, not the sound. A log on your PC, <code>%APPDATA%\PocketSpeaker\diagnostics.log</code>, records events, your phone’s local IP address and its browser name. It is not sent anywhere, and uninstalling removes it.</p></div>
+      </details>
+      <details>
+        <summary>Does it use the internet?</summary>
+        <div><p>It asks GitHub for a small file, <code>latest.json</code>, shortly after it opens and every 12 hours while it stays open, to see if there is a new version. That is the only internet request we have found in our code. The PC window is drawn by Microsoft Edge WebView2, a part of Windows. We have not checked whether WebView2 makes requests of its own.</p></div>
+      </details>
+      <details>
+        <summary>Who can listen?</summary>
+        <div><p>Anyone on your network who has your link, up to six at once. The link stays the same until you click <strong>New link</strong>, which also disconnects phones.</p></div>
+      </details>
+      <details>
+        <summary>How do I stop sharing?</summary>
+        <div><p>Click <strong>Pause sharing</strong> in the PC window, or close the window.</p></div>
+      </details>
+      <details>
+        <summary>What if the connection drops?</summary>
+        <div><p>The phone page is designed to reconnect by itself. It did on an iPhone after the PC app restarted, before the new design. A Wi-Fi drop is not tested yet.</p></div>
+      </details>
+      <details>
+        <summary>Is it really free?</summary>
+        <div><p>Yes. There is no paid version. The source code is private.</p></div>
+      </details>
+      <p class="more">Stuck on something? Go to <a href="support.html">setup and support</a>.</p>
     </div>
   </section>
 
-  <section class="band clay see" aria-labelledby="see-title">
-    <div class="wrap">
-      <div class="see-text">
-        <h2 id="see-title">See where the sound is.</h2>
-        <p class="lead">The light behind the glass is how loud your PC was in the last 30 seconds. If you fall behind, one tap brings you back.</p>
-      </div>
-      <div class="phones">
-        <figure>
-          <img src="assets/phone-live.jpg" width="640" height="1223" loading="lazy" alt="The phone page in Live mode, titled Playing from your PC. Tall red peaks glow behind ribbed glass up to the label Now.">
-          <figcaption><strong>Live</strong> The shortest delay. Keep the phone’s screen on.</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/phone-background.jpg" width="640" height="1223" loading="lazy" alt="The phone page in Background mode. A white line marks where playback is, with a button named Jump to live.">
-          <figcaption><strong>Background</strong> Made for a locked phone. Runs a few seconds behind.</figcaption>
-        </figure>
-      </div>
+  <section class="end" data-theme="red" aria-labelledby="end-title">
+    <div class="end-words">
+      <h2 id="end-title" class="giant" data-split>Hear your PC<br>on your phone.</h2>
+      <a class="btn magnet" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe"><span>Download for Windows</span></a>
+      <p class="meta">Free. Version 1.0.3, 17.2 MB, for 64-bit Windows 10 and 11.</p>
     </div>
-  </section>
-
-  <section class="band red" id="limits" aria-labelledby="limits-title">
-    <div class="wrap">
-      <h2 id="limits-title">Know this before you download.</h2>
-      <dl class="grid">
-        <div><dt>It has a delay</dt><dd>Fine for music and podcasts. Not for gaming, or video that needs lip-sync. We haven’t measured it, so we don’t quote a figure.</dd></div>
-        <div><dt>It isn’t encrypted</dt><dd>Sound travels over your Wi-Fi as plain HTTP. Only use a network you trust.</dd></div>
-        <div><dt>It isn’t code-signed yet</dt><dd>Windows may warn you about the installer. You can <a href="support.html#verify">check the file</a> before you run it.</dd></div>
-        <div><dt>Your PC keeps playing</dt><dd>The phone gets a copy of the default Windows output. Muting the PC may mute the phone too.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="need-title">
-    <div class="wrap">
-      <h2 id="need-title">One PC. Up to six phones. The same Wi-Fi.</h2>
-      <dl class="grid">
-        <div><dt>PC</dt><dd>64-bit Windows 10 or 11.</dd></div>
-        <div><dt>Phones</dt><dd>Any with a web browser. There is nothing to install on them.</dd></div>
-        <div><dt>Network</dt><dd>PC and phone on the same local network. Sound goes straight between them, with no cloud in the middle.</dd></div>
-        <div><dt>What we tried</dt><dd>It worked on Android and iPhone, including Safari and Opera. Home Wi-Fi and Windows 10 are not tested yet.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="band cream split" id="privacy" aria-labelledby="privacy-title">
-    <div class="wrap">
-      <h2 id="privacy-title">Your sound stays on your Wi-Fi.</h2>
-      <div>
-        <details>
-          <summary>What does the app keep?</summary>
-          <p>No sound is written to disk, and the microphone is not captured. The glass keeps 30 seconds of loudness readings in memory, not the sound. A log on your PC, <code>%APPDATA%\PocketSpeaker\diagnostics.log</code>, records events, your phone’s local IP address and its browser name. It is not sent anywhere, and uninstalling removes it.</p>
-        </details>
-        <details>
-          <summary>Does it use the internet?</summary>
-          <p>It asks GitHub for a small file, <code>latest.json</code>, shortly after it opens and every 12 hours while it stays open, to see if there is a new version. That is the only internet request we have found in our code. The PC window is drawn by Microsoft Edge WebView2, a part of Windows. We have not checked whether WebView2 makes requests of its own.</p>
-        </details>
-        <details>
-          <summary>Who can listen?</summary>
-          <p>Anyone on your network who has your link, up to six at once. The link stays the same until you click <strong>New link</strong>, which also disconnects phones.</p>
-        </details>
-        <details>
-          <summary>How do I stop sharing?</summary>
-          <p>Click <strong>Pause sharing</strong> in the PC window, or close the window.</p>
-        </details>
-        <details>
-          <summary>What if the connection drops?</summary>
-          <p>The phone page is designed to reconnect by itself. It did on an iPhone after the PC app restarted, before the new design. A Wi-Fi drop is not tested yet.</p>
-        </details>
-        <details>
-          <summary>Is it really free?</summary>
-          <p>Yes. There is no paid version. The source code is private.</p>
-        </details>
-        <p class="more">Stuck on something? Go to <a href="support.html">setup and support</a>.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="hero end" aria-labelledby="end-title">
-    <div class="glass"><img src="assets/glass-end.jpg" width="1920" height="1080" alt=""></div>
-    <div class="wrap">
-      <h2 id="end-title">Hear your PC on your phone.</h2>
-      <a class="button" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe">Download for Windows</a>
-    </div>
+    <div class="mark" data-cursor="Touch"><canvas aria-hidden="true"></canvas></div>
   </section>
 </main>
 
-<footer class="bottom">
-  <img src="assets/logo.svg" width="162" height="24" alt="Pocket Speaker" loading="lazy">
-  <p><a href="support.html">Support</a><a href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest">Release notes</a></p>
+<footer class="bottom" data-theme="ink">
+  <a class="logo" href="./" aria-label="Pocket Speaker, home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1014" height="150" viewBox="0 0 1014 150"><path fill="#ef472a" d="M0 0h42v150H0z M49 0h42v84H49z M98 0a42 42 0 0 1 0 84z"/><path fill="#ffffff" d="M180.27 120V30H210Q225.21 30 232.97 36.49Q240.73 42.99 240.73 56.06Q240.73 69.12 232.86 75.97Q225 82.81 210 82.81H196.85V120ZM196.85 67.94H208.29Q215.73 67.94 219.87 65.33Q224.02 62.72 224.02 56.26Q224.02 50.01 220.08 47.47Q216.14 44.93 208.29 44.93H196.85ZM275.07 121.27Q265.85 121.27 258.58 116.99Q251.31 112.72 247.15 105.19Q242.99 97.67 242.99 88.07Q242.99 78.47 247.12 71.01Q251.25 63.55 258.52 59.31Q265.79 55.08 275.06 55.08Q284.34 55.08 291.51 59.3Q298.69 63.53 302.85 71.01Q307.01 78.48 307.01 88.11Q307.01 97.66 302.87 105.16Q298.72 112.66 291.51 116.96Q284.29 121.27 275.07 121.27ZM275.09 107.17Q280.05 107.17 283.61 104.88Q287.18 102.59 289.05 98.29Q290.92 93.99 290.92 88.1Q290.92 82.09 289.05 77.87Q287.18 73.64 283.61 71.38Q280.05 69.12 275.09 69.12Q270.03 69.12 266.44 71.41Q262.85 73.7 260.94 77.89Q259.03 82.09 259.03 88.1Q259.03 93.99 260.94 98.29Q262.85 102.59 266.44 104.88Q270.03 107.17 275.09 107.17ZM341.81 121.27Q334.09 121.27 328.29 118.53Q322.49 115.79 318.59 111.09Q314.69 106.39 312.75 100.45Q310.82 94.51 310.82 88.11Q310.82 81.75 312.75 75.81Q314.69 69.87 318.59 65.21Q322.49 60.55 328.29 57.81Q334.09 55.08 341.81 55.08Q351.47 55.08 358.59 59.7Q365.72 64.32 369.18 73.82L355.16 79.35Q353.66 74.78 350.47 71.89Q347.28 69 341.81 69Q336.57 69 333.25 71.77Q329.93 74.55 328.39 78.91Q326.85 83.28 326.85 88.11Q326.85 92.94 328.39 97.36Q329.93 101.79 333.25 104.54Q336.57 107.29 341.81 107.29Q347.28 107.29 350.47 104.43Q353.66 101.56 355.16 96.94L369.18 102.46Q365.72 111.97 358.59 116.62Q351.47 121.27 341.81 121.27ZM418.5 120 400.11 90.92 390.14 102.1V81.99L414.49 56.34H434.92L411.83 80.15L437.58 120ZM375.42 120V30H391.51V120ZM470.45 121.27Q462.18 121.27 456.22 118.59Q450.25 115.92 446.45 111.28Q442.66 106.65 440.86 100.77Q439.07 94.9 439.07 88.55Q439.07 82.35 440.84 76.38Q442.61 70.42 446.24 65.61Q449.86 60.81 455.64 57.94Q461.41 55.08 469.41 55.08Q476.85 55.08 482.4 57.59Q487.96 60.11 491.61 64.58Q495.26 69.05 497.1 74.94Q498.93 80.82 498.93 87.56Q498.93 88.55 498.87 90.15Q498.8 91.75 498.54 93.56H455.11Q455.73 100.37 460.18 103.83Q464.64 107.29 471.27 107.29Q476.28 107.29 480.88 105.6Q485.48 103.91 489.09 100.61L497.1 111.5Q492.68 115.02 488.65 117.17Q484.62 119.33 480.3 120.3Q475.97 121.27 470.45 121.27ZM483.13 85.52Q483.38 84.49 483.53 83.46Q483.67 82.42 483.67 81.47Q483.67 78.76 482.69 76.39Q481.71 74.03 479.89 72.25Q478.06 70.47 475.51 69.45Q472.95 68.43 469.75 68.43Q464.97 68.43 461.78 70.39Q458.59 72.35 456.94 75.37Q455.29 78.4 454.9 81.7H488.45ZM530.96 121.27Q525.89 121.27 521.48 119.33Q517.06 117.39 514.41 113.01Q511.77 108.64 511.77 101.33V41.54L527.99 32.79V96.86Q527.99 102.39 529.51 105.25Q531.03 108.12 535.35 108.12Q536.64 108.12 538.29 107.84Q539.94 107.55 541.85 107.04V119.35Q539.17 120.34 536.46 120.8Q533.74 121.27 530.96 121.27ZM500.15 68.81V56.34H541.85V68.81ZM606.78 121.73Q592.37 121.73 583.18 114.24Q573.98 106.75 571.97 94.3L588.27 90.28Q589.69 98.54 594.76 102.71Q599.83 106.88 607.32 106.88Q611.35 106.88 614.54 105.49Q617.73 104.09 619.59 101.43Q621.45 98.77 621.45 95.26Q621.45 91.8 619.49 89.36Q617.53 86.92 613.6 84.87Q609.67 82.81 603.76 80.57Q595.26 77.26 589.53 73.48Q583.8 69.69 580.93 64.63Q578.06 59.57 578.06 52.73Q578.06 45.49 581.62 39.93Q585.17 34.36 591.58 31.18Q598 27.99 606.47 27.99Q615.54 27.99 622.55 32.13Q629.56 36.28 633.79 44.59L620.5 52.7Q617.84 47.87 614.16 45.33Q610.47 42.78 605.93 42.78Q602.78 42.78 600.25 44Q597.72 45.21 596.25 47.37Q594.77 49.52 594.77 52.39Q594.77 55.36 596.52 57.68Q598.26 60.01 602.18 62.09Q606.11 64.17 612.46 66.57Q620.8 69.69 626.45 73.41Q632.09 77.13 635.06 82.13Q638.03 87.12 638.03 94.23Q638.03 102.23 634.09 108.44Q630.15 114.65 623.14 118.19Q616.13 121.73 606.78 121.73ZM644.83 146.34V56.34H660.79V73.39L657 74.73Q658.67 67.08 662.05 62.84Q665.42 58.59 669.84 56.83Q674.27 55.08 679.03 55.08Q687.44 55.08 693.54 59.4Q699.63 63.73 702.9 71.23Q706.17 78.73 706.17 88.24Q706.17 98.57 702.53 105.99Q698.88 113.41 692.73 117.34Q686.57 121.27 679.03 121.27Q673.96 121.27 669.46 119.23Q664.95 117.19 661.8 112.96Q658.65 108.74 657.46 102.28L660.79 102.8V146.34ZM674.66 106.6Q679.39 106.6 682.83 104.35Q686.28 102.1 688.18 97.95Q690.08 93.79 690.08 88.24Q690.08 82.61 688.18 78.45Q686.28 74.29 682.83 72.04Q679.39 69.8 674.66 69.8Q670.01 69.8 666.55 72.08Q663.09 74.37 661.22 78.49Q659.35 82.61 659.35 88.24Q659.35 93.79 661.22 97.91Q663.09 102.03 666.55 104.31Q670.01 106.6 674.66 106.6ZM740.95 121.27Q732.68 121.27 726.72 118.59Q720.75 115.92 716.95 111.28Q713.16 106.65 711.36 100.77Q709.57 94.9 709.57 88.55Q709.57 82.35 711.34 76.38Q713.11 70.42 716.74 65.61Q720.36 60.81 726.14 57.94Q731.91 55.08 739.91 55.08Q747.35 55.08 752.9 57.59Q758.46 60.11 762.11 64.58Q765.76 69.05 767.6 74.94Q769.43 80.82 769.43 87.56Q769.43 88.55 769.37 90.15Q769.3 91.75 769.04 93.56H725.61Q726.23 100.37 730.68 103.83Q735.14 107.29 741.77 107.29Q746.78 107.29 751.38 105.6Q755.98 103.91 759.59 100.61L767.6 111.5Q763.18 115.02 759.15 117.17Q755.12 119.33 750.8 120.3Q746.47 121.27 740.95 121.27ZM753.63 85.52Q753.88 84.49 754.03 83.46Q754.17 82.42 754.17 81.47Q754.17 78.76 753.19 76.39Q752.21 74.03 750.39 72.25Q748.56 70.47 746.01 69.45Q743.45 68.43 740.25 68.43Q735.47 68.43 732.28 70.39Q729.09 72.35 727.44 75.37Q725.79 78.4 725.4 81.7H758.95ZM817.38 120 816.15 110.39V79.79Q816.15 74.13 812.58 71.37Q809.02 68.61 802.95 68.61Q797.86 68.61 792.64 70.58Q787.43 72.56 783.4 76.2L775.29 65.3Q781.98 59.8 789.02 57.44Q796.05 55.08 804.27 55.08Q817.41 55.08 824.76 61.65Q832.1 68.22 832.1 79.79V120ZM798.2 121.27Q791.2 121.27 785.68 118.67Q780.17 116.07 777.03 111.32Q773.9 106.57 773.9 100.32Q773.9 94.87 776.18 90.92Q778.47 86.97 782.21 84.83Q785.34 82.94 789.31 82.14Q793.29 81.34 797.76 81.34H817.49V93.25H800.08Q798.02 93.25 796.04 93.61Q794.06 93.97 792.59 95.03Q791.38 95.93 790.68 97.29Q789.98 98.64 789.98 100.37Q789.98 104.01 792.84 106.17Q795.69 108.33 800.47 108.33Q804.76 108.33 808.31 106.45Q811.86 104.58 814 101.3Q816.15 98.02 816.15 93.84L820.43 102.28Q818.65 108.97 815.25 113.18Q811.86 117.39 807.48 119.33Q803.1 121.27 798.2 121.27ZM884 120 865.61 90.92 855.64 102.1V81.99L879.99 56.34H900.42L877.33 80.15L903.08 120ZM840.92 120V30H857.01V120ZM936.45 121.27Q928.18 121.27 922.22 118.59Q916.25 115.92 912.45 111.28Q908.66 106.65 906.86 100.77Q905.07 94.9 905.07 88.55Q905.07 82.35 906.84 76.38Q908.61 70.42 912.24 65.61Q915.86 60.81 921.64 57.94Q927.41 55.08 935.41 55.08Q942.85 55.08 948.4 57.59Q953.96 60.11 957.61 64.58Q961.26 69.05 963.1 74.94Q964.93 80.82 964.93 87.56Q964.93 88.55 964.87 90.15Q964.8 91.75 964.54 93.56H921.11Q921.73 100.37 926.18 103.83Q930.64 107.29 937.27 107.29Q942.28 107.29 946.88 105.6Q951.48 103.91 955.09 100.61L963.1 111.5Q958.68 115.02 954.65 117.17Q950.62 119.33 946.3 120.3Q941.97 121.27 936.45 121.27ZM949.13 85.52Q949.38 84.49 949.53 83.46Q949.67 82.42 949.67 81.47Q949.67 78.76 948.69 76.39Q947.71 74.03 945.89 72.25Q944.06 70.47 941.51 69.45Q938.95 68.43 935.75 68.43Q930.97 68.43 927.78 70.39Q924.59 72.35 922.94 75.37Q921.29 78.4 920.9 81.7H954.45ZM970.34 120V56.34H986.5V73.62L983.97 73.88Q984.41 68.35 987.37 64.11Q990.33 59.88 994.68 57.48Q999.03 55.08 1003.5 55.08Q1006.7 55.08 1009.61 55.92Q1012.51 56.75 1015.66 58.69L1007.91 73.15Q1006.52 72.3 1004.27 71.67Q1002.03 71.04 999.86 71.04Q997.3 71.04 994.89 71.97Q992.47 72.9 990.6 74.84Q988.73 76.79 987.67 79.92Q987.07 81.73 986.75 84.56Q986.43 87.38 986.43 92.65V120Z"/></svg></a>
+  <p><button type="button" class="motion" aria-pressed="false">Pause motion</button><a class="roll" href="support.html"><span data-text="Support">Support</span></a><a class="roll" href="https://github.com/umerraza28/pocket-speaker-releases/releases/latest"><span data-text="Release notes">Release notes</span></a></p>
 </footer>
+</div>
+</div>
+<div class="cursor" aria-hidden="true"><span></span></div>
 </body>
 </html>
