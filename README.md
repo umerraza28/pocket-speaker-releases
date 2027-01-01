@@ -2,7 +2,7 @@
 
 Free Windows software that plays your PC's audio on a phone, through the phone's browser. No phone app, no account, no cloud relay.
 
-## [Download Pocket Speaker 1.0.2 for Windows](https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe)
+## [Download Pocket Speaker 1.0.3 for Windows](https://github.com/umerraza28/pocket-speaker-releases/releases/latest/download/PocketSpeaker-Setup.exe)
 
 [Release notes](https://github.com/umerraza28/pocket-speaker-releases/releases/latest)
 
@@ -42,10 +42,10 @@ In PowerShell, from the folder that holds the file:
 Get-FileHash .\PocketSpeaker-Setup.exe -Algorithm SHA256
 ```
 
-Expected for 1.0.2:
+Expected for 1.0.3:
 
 ```
-bec3bd80f1a8c74bb157c16f9c192a1768c18ad94099012440b1e2cd950418a7
+18a68422a2365cf3cab52b463049b761359d4040e57ea83125de001de0574bc0
 ```
 
 If it doesn't match, don't run the file. A match shows your file is the same as the one this hash was taken from. It doesn't show who made it or that it's safe.
