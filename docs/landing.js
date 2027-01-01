@@ -321,6 +321,9 @@ document.fonts.ready.then(() => {
       .fromTo(portal, {autoAlpha: 0, clipPath: screenClip}, {autoAlpha: 1, duration: .25, immediateRender: false}, .9)
       .to(portal, {clipPath: 'inset(0px 0px 0px 0px round 0px)', duration: 1.2, ease: 'power2.inOut'}, 1.1)
       .from('.portal h2, .portal p', {y: 90, autoAlpha: 0, duration: .6, stagger: .15, ease: 'power3.out'}, 1.9)
+      // Once the glass fills the screen, put away what is under it: its bright words showed as a hairline below.
+      .set('.hero', {visibility: 'hidden'}, 2.35)
+      .set(stage, {backgroundColor: '#0d0b0e'}, 2.35)
       .to({}, {duration: .5});
     gsap.set(portal, {autoAlpha: 0});
 
