@@ -299,7 +299,7 @@ document.fonts.ready.then(() => {
   gsap.from(heroSplit.words, {yPercent: 118, duration: 1.2, ease: 'expo.out', stagger: .08});
   gsap.from(['.hero-lead', '.hero-cta'], {y: 40, autoAlpha: 0, duration: 1, ease: 'expo.out', delay: .45, stagger: .08});
   gsap.from(heroPhone.el.parentNode, {y: () => innerHeight * .45, duration: 1.4, ease: 'expo.out', delay: .25});
-  gsap.from(header, {y: -30, autoAlpha: 0, duration: .8, delay: .5, clearProps: 'transform,opacity,visibility'});
+  gsap.from(header, {autoAlpha: 0, duration: .8, delay: .5, clearProps: 'opacity,visibility'});   // Fade only: its slide belongs to CSS.
 
   const mm = gsap.matchMedia();
   mm.add('(min-width: 1001px) and (min-height: 600px)', () => {
